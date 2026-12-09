@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My English App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 My English Words</h1>
+    <div id="streak">🔥 0-day streak</div>
+  </header>
+
+  <!-- SEARCH SCREEN -->
+  <section id="search-screen">
+    <div class="search-box">
+      <input type="text" id="word-input" placeholder="Type any English word..." autocomplete="off">
+      <button id="search-btn">Search</button>
+    </div>
+    <div id="search-result"></div>
+  </section>
+
+  <!-- REVIEW SCREEN (opens from reminder) -->
+  <section id="review-screen" class="hidden">
+    <div id="review-content"></div>
+  </section>
+
+  <!-- LIBRARY SCREEN -->
+  <section id="library-screen" class="hidden">
+    <h2>My Library</h2>
+    <div id="library-stats"></div>
+    <div id="library-list"></div>
+    <button id="export-btn">⬇️ Export My Words</button>
+  </section>
+
+  <!-- BOTTOM NAVIGATION -->
+  <nav class="bottom-nav">
+    <button id="nav-search" class="active">🔍 Search</button>
+    <button id="nav-library">📖 Library</button>
+    <button id="nav-review">🎯 Review</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
